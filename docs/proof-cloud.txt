@@ -1,0 +1,96 @@
+# Production run on Inngest Cloud, 2026-12-22 (UTC). Site: https://most-overengineered-e-press.vercel.app
+# P = primitive number. Lines are the live updates each run published, with its run id.
+== door: 29 updates, 17 runs
+17:11:21.156 P8 done 01MAFBRXG3RH5AABB3RDVR759W You pressed E 5 times. We heard one.
+17:11:21.742 P2 done 01MAFBRY0RXNHB5ESWRW8G9KWZ Confirmed: it is a door.
+17:11:21.847 P1 retrying 01MAFBRY0RXNHB5ESWRW8G9KWZ The scout dropped the map. Retrying only this step.
+17:11:22.368 P1 done 01MAFBRY0RXNHB5ESWRW8G9KWZ Door located, 40 studs away.
+17:11:22.652 P10 working 01MAFBRY0RXNHB5ESWRW8G9KWZ Three people were here first. You have a live-game pass.
+17:11:24.624 P10 done 01MAFBRZCR3GEWXVWR3QYZHHQH Your live-game pass moved you up the queue.
+17:11:24.707 P6 done 01MAFBRZ6MTJKD6Y83EA7AT9X9 Diver B admitted next door, in a separate lane.
+17:11:24.903 P5 working 01MAFBRY0RXNHB5ESWRW8G9KWZ Holding for dramatic effect. You may still walk away.
+17:11:26.067 P6 done 01MAFBRZ6MD6ZZ6FM6QAMMKMHR Builderman's cousin admitted. One at a time in this place.
+17:11:26.201 P6 done 01MAFBRZ6NY72G3933G7VRNCSP Diver A admitted next door, in a separate lane.
+17:11:27.830 P6 done 01MAFBRZ6NN07E6Q73DW7K9NQP Noob #4 admitted. One at a time in this place.
+17:11:29.470 P6 done 01MAFBRZ6N7K1DWJN8ZHDC8TQK Guest 1337 admitted. One at a time in this place.
+17:11:30.058 P5 done 01MAFBRY0RXNHB5ESWRW8G9KWZ Paused for 5 seconds. Used no compute.
+17:11:30.087 P4 working 01MAFBRY0RXNHB5ESWRW8G9KWZ Waiting for a human to sign.
+17:11:31.057 P4 done 01MAFBRY0RXNHB5ESWRW8G9KWZ Signed. The press may proceed.
+17:11:31.268 P12 working 01MAFBRY0RXNHB5ESWRW8G9KWZ Strategy drawn: line up first, then press.
+17:11:33.181 P3 working 01MAFBS91JN7HKG6R9969SJ33H Mandatory rehearsal press complete.
+17:11:33.211 P7 working 01MAFBS91JN7HKG6R9969SJ33H One press per 3 seconds. The E key is resting.
+17:11:36.311 P3 working 01MAFBS9YC36JB89YR9DBZAXJ6 Press 1 worked.
+17:11:36.777 P3 done 01MAFBRY0RXNHB5ESWRW8G9KWZ The finger was invoked 2 times and has been released.
+17:11:36.807 P7 done 01MAFBRY0RXNHB5ESWRW8G9KWZ The E key was given time to recover between presses.
+17:11:37.499 P9 done 01MAFBSD7RVB1C26TYTA4R4JZJ Inspector 1: the door is open.
+17:11:37.767 P9 done 01MAFBSD7RFPV05KR9BZQEQQAJ Inspector 2: the door was closed before.
+17:11:38.068 P9 done 01MAFBSD7RP570509V7CEF4Z73 Inspector 3: the door is a door.
+17:11:38.310 P9 retrying 01MAFBSD7RHRZJAZV6G03RNYYF Inspector 4 lost a clipboard. The other four carry on.
+17:11:40.039 P9 done 01MAFBSD7RMJRV8WDSMGW5WV4K Inspector 5: the door squeaks correctly.
+17:11:40.190 P9 done 01MAFBSD7RHRZJAZV6G03RNYYF Inspector 4: the door has not become a wall.
+17:11:53.861 P11 done 01MAFBSX76K3D30QSPN7KP4476 5 reports, 1 ledger entry.
+17:11:56.347 P12 done 01MAFBSDH9MYJAP8MPKBQ19ERB Scored: worth it. The strategy gets the credit.
+== door2: 31 updates, 18 runs
+17:12:20.997 P8 done 01MAFBTR0K3HCMG6CTK5ZCH18T You pressed E 5 times. We heard one.
+17:12:21.556 P2 done 01MAFBTREN6Y7KAZBCBG8TF88S Confirmed: it is a door.
+17:12:21.663 P1 retrying 01MAFBTREN6Y7KAZBCBG8TF88S The scout dropped the map. Retrying only this step.
+17:12:22.116 P1 done 01MAFBTREN6Y7KAZBCBG8TF88S Door located, 31 studs away.
+17:12:22.367 P10 working 01MAFBTREN6Y7KAZBCBG8TF88S Three people were here first. You have a live-game pass.
+17:12:23.710 P6 done 01MAFBTSGAMF27D0Z17YDCZ759 Diver B admitted next door, in a separate lane.
+17:12:23.758 P6 done 01MAFBTSG8QGQH8SJCH7TSGNKD Builderman's cousin admitted. One at a time in this place.
+17:12:25.175 P6 done 01MAFBTSGAWGXPN2SA901DZVSQ Diver A admitted next door, in a separate lane.
+17:12:25.271 P10 done 01MAFBTSPQGC525W0080QV0BZM Your live-game pass moved you up the queue.
+17:12:25.579 P5 working 01MAFBTREN6Y7KAZBCBG8TF88S Holding for dramatic effect. You may still walk away.
+17:12:26.750 P6 done 01MAFBTSGACK4NZCE6FQJWHEDN Noob #4 admitted. One at a time in this place.
+17:12:28.292 P6 done 01MAFBTSGAJ3KKGJ2RW62JXMQG Guest 1337 admitted. One at a time in this place.
+17:12:30.782 P5 done 01MAFBTREN6Y7KAZBCBG8TF88S Paused for 5 seconds. Used no compute.
+17:12:30.812 P4 working 01MAFBTREN6Y7KAZBCBG8TF88S Waiting for a human to sign.
+17:12:32.427 P4 done 01MAFBTREN6Y7KAZBCBG8TF88S Signed. The press may proceed.
+17:12:32.621 P12 working 01MAFBTREN6Y7KAZBCBG8TF88S Strategy drawn: line up first, then press.
+17:12:34.267 P3 working 01MAFBV4ZK83FTHFCTJBFRBJTF Mandatory rehearsal press complete.
+17:12:34.297 P7 working 01MAFBV4ZK83FTHFCTJBFRBJTF One press per 3 seconds. The E key is resting.
+17:12:38.035 P3 working 01MAFBV5MJH1R3K238NPGBNXN8 Press 1 did nothing.
+17:12:38.101 P7 working 01MAFBV5MJH1R3K238NPGBNXN8 One press per 3 seconds. The E key is resting.
+17:12:40.564 P3 working 01MAFBV9BJVJTBBTB8EKAKK87F Press 2 worked.
+17:12:40.985 P3 done 01MAFBTREN6Y7KAZBCBG8TF88S The finger was invoked 3 times and has been released.
+17:12:41.017 P7 done 01MAFBTREN6Y7KAZBCBG8TF88S The E key was given time to recover between presses.
+17:12:41.781 P9 done 01MAFBVBZ9P3T7P42S7SW2RPP0 Inspector 1: the door is open.
+17:12:42.046 P9 done 01MAFBVBZ9RHZXECJQ6Z4AC99R Inspector 2: the door was closed before.
+17:12:42.323 P9 done 01MAFBVBZ9BBQFMM0A8P4H401G Inspector 3: the door is a door.
+17:12:42.593 P9 retrying 01MAFBVBZ9VV45C0R6WF5N0KG0 Inspector 4 lost a clipboard. The other four carry on.
+17:12:43.963 P9 done 01MAFBVBZ91G85AR1MR17E315R Inspector 5: the door squeaks correctly.
+17:12:44.249 P9 done 01MAFBVBZ9VV45C0R6WF5N0KG0 Inspector 4: the door has not become a wall.
+17:12:57.701 P11 done 01MAFBVVV8C4FWDRJPX9ND2J52 5 reports, 1 ledger entry.
+17:13:00.377 P12 done 01MAFBVC7YMW13S9SW2DDD0T00 Scored: worth it. The strategy gets the credit.
+== refuse: 15 updates, 8 runs
+17:11:21.156 P8 done 01MAFBRXG3YJWSN10RH2A7T6C6 You pressed E 5 times. We heard one.
+17:11:21.748 P2 done 01MAFBRY0X4AW3X37MEF6KZYND Car doors count as doors. Precedent noted.
+17:11:21.847 P1 retrying 01MAFBRY0X4AW3X37MEF6KZYND The scout dropped the map. Retrying only this step.
+17:11:22.363 P1 done 01MAFBRY0X4AW3X37MEF6KZYND Car located, 39 studs away.
+17:11:22.660 P10 working 01MAFBRY0X4AW3X37MEF6KZYND Three people were here first. You have a live-game pass.
+17:11:24.056 P6 done 01MAFBRZ69K5SNB7KDSBF4JZQ5 Builderman's cousin admitted. One at a time in this place.
+17:11:24.059 P6 done 01MAFBRZ68NK7XQM8XGRK7A34A Diver B admitted next door, in a separate lane.
+17:11:25.534 P10 done 01MAFBRZD2NJ8RTPM59F9TD67R Your live-game pass moved you up the queue.
+17:11:25.566 P6 done 01MAFBRZ69N9E4JXX2E3YJ0Y6G Diver A admitted next door, in a separate lane.
+17:11:27.060 P6 done 01MAFBRZ6A75A9Q70E4SMTQG3T Guest 1337 admitted. One at a time in this place.
+17:11:28.293 P5 working 01MAFBRY0X4AW3X37MEF6KZYND Holding for dramatic effect. You may still walk away.
+17:11:28.570 P6 done 01MAFBRZ6AYQT7S7VE67YGA3GH Noob #4 admitted. One at a time in this place.
+17:11:33.467 P5 done 01MAFBRY0X4AW3X37MEF6KZYND Paused for 5 seconds. Used no compute.
+17:11:33.501 P4 working 01MAFBRY0X4AW3X37MEF6KZYND Waiting for a human to sign.
+17:11:34.455 P4 stopped 01MAFBRY0X4AW3X37MEF6KZYND Permission denied. E remains unpressed.
+== walk: 12 updates, 7 runs
+17:12:23.833 P8 done 01MAFBTTMS68HTHQ4RV6RBGD29 You pressed E 5 times. We heard one.
+17:12:24.145 P2 done 01MAFBTV67F7Q35Q97SW45GB95 Car doors count as doors. Precedent noted.
+17:12:24.274 P1 retrying 01MAFBTV67F7Q35Q97SW45GB95 The scout dropped the map. Retrying only this step.
+17:12:25.039 P1 done 01MAFBTV67F7Q35Q97SW45GB95 Car located, 13 studs away.
+17:12:25.236 P10 working 01MAFBTV67F7Q35Q97SW45GB95 Three people were here first. You have a live-game pass.
+17:12:26.739 P10 done 01MAFBTWG6V637ZJRV84XZ1EW7 Your live-game pass moved you up the queue.
+17:12:26.813 P6 done 01MAFBTW9NJP97PMJ9Y4SXTQ5T Diver B admitted next door, in a separate lane.
+17:12:27.080 P5 working 01MAFBTV67F7Q35Q97SW45GB95 Holding for dramatic effect. You may still walk away.
+17:12:28.414 P6 done 01MAFBTW9N4EG3Q3QHBTVPK46X Diver A admitted next door, in a separate lane.
+17:12:28.543 P6 done 01MAFBTW9NMFD2KGC7SAH9VWHN Builderman's cousin admitted. One at a time in this place.
+17:12:30.266 P6 done 01MAFBTW9N5Q55SZYRFC27PAZF Noob #4 admitted. One at a time in this place.
+17:12:31.721 P5 stopped 01MAFBTV67F7Q35Q97SW45GB95 You walked away. The scheduled press was cancelled.
+== painting: 2 updates, 2 runs
+17:12:23.855 P8 done 01MAFBTTM9YAMJH2X3R8MBN3Z2 You pressed E 5 times. We heard one.
+17:12:26.217 P2 stopped 01MAFBTV90J5BWC2C3KH9EJRBN That is a painting of a door. Zero retries were attempted.

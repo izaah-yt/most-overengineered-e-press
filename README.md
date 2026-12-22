@@ -4,7 +4,7 @@ In a lot of games you walk up to a door, press **E**, and the door opens.
 
 Here, pressing E opens a case file. The case needs a scout, a queue, a dramatic pause, a human signature, a hired finger, five inspectors and a bookkeeper. One press takes about 35 seconds and 16 Inngest runs. The door opens onto the same field you were already standing in.
 
-**Try it:** PREVIEW_URL_HERE
+**Try it:** https://most-overengineered-e-press.vercel.app
 
 ![Five inspectors in hard hats confirm that a door is open](docs/inspectors.png)
 

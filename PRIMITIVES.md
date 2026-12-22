@@ -23,3 +23,5 @@ Everything runs from one key press on the page. The numbers are the official les
 - [docs/proof-broken-copy-a.txt](docs/proof-broken-copy-a.txt): the same checks against a copy with debounce, throttling, batching, cancellation, fail fast, retries and scoring broken. They fail, as they should. The checks for 4, 6 and 10 were too weak at that point and still passed, so they were rewritten.
 - [docs/proof-broken-copy-b.txt](docs/proof-broken-copy-b.txt): the rewritten checks for 4, 6 and 10, failing against a copy with the wait, the concurrency key and the priority removed.
 - Check 3 failed in copy A because the jammed queue meant no finger was ever hired. Invoke itself was not removed in either copy.
+
+- **On Inngest Cloud:** `docs/proof-cloud.txt` has the run ids from the live site: two full door runs, a refusal, a walk-away and a rejected painting. All twelve primitives appear in each door run.

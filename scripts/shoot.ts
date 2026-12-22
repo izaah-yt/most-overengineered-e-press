@@ -1,5 +1,5 @@
 /** Plays the page in a headless browser and saves a picture at each stage. */
-import { mkdirSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright-core";
 const APP = process.env.APP_URL ?? "http://localhost:3000";
 const fail = async (e: unknown) => { await page.screenshot({ path: `proof/shots/FAIL-${target}-${w}.png` }); console.log(target, w, "FAILED", String(e).split("\n")[0], "| desk:", await page.locator("#desk").innerText(), "|", errors.slice(0, 3)); await browser.close(); process.exit(1); };
@@ -8,6 +8,9 @@ mkdirSync("proof/shots", { recursive: true });
 const browser = await chromium.launch({ channel: "chrome", args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
 const page = await browser.newPage({ viewport: { width: w, height: h } });
 const errors: string[] = []; page.on("pageerror", (e) => errors.push(e.message)); page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+const frames: { at: number; body: string }[] = []; page.on("websocket", (ws) => ws.on("framereceived", (f) => frames.push({ at: Date.now(), body: String(f.payload) })));
+/** Every update the page received, with its run id, as evidence for a run on Inngest Cloud. */
+process.on("exit", () => { if (process.env.FRAMES) writeFileSync(process.env.FRAMES, frames.map((f) => `${new Date(f.at).toISOString()} ${f.body}`).join("\n") + "\n"); });
 const shot = (n: string) => page.screenshot({ path: `proof/shots/${target}-${w}-${n}.png` });
 try {
 await page.goto(APP); await page.getByText("Press it as many times").waitFor({ timeout: 20000 });
