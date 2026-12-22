@@ -1,0 +1,16 @@
+# proof run 2026-12-22T16:37:04.225Z  app http://localhost:3100  dev server http://localhost:8388
+PASS  02 fail fast  |  painting: run 01MAF9T8FZJS3Z2X1ES5J5QN06 FAILED after 1 attempt of 5 allowed
+PASS  05 sleep and cancel  |  run 01MAF9T8G0HQEVMGGK7WRFS7M7 CANCELLED while asleep; never reached the signature
+PASS  08 debounce  |  7 E events -> 1 run 01MAF9T89VRKK97GZVM0BMDAES
+PASS  01 durable steps  |  scout-the-door failed once, then completed; the step before it ran once and was not repeated
+PASS  03 invoke  |  run 01MAF9T8G0N2E0RVMFWH5SK5XH invoked finger 2x: scout-first-rehearsal, scout-first-press-1
+FAIL  04 wait for event  |  asked at 16:37:26, no finger run until it was signed
+FAIL  10 priority  |  joined last of four; admitted order: Guest 1337 > Noob #4 > You > Builderman's cousin
+FAIL  06 concurrency key  |  gaps in this place 1344, 2714, 2704ms (one at a time); next door overlapped to within 1347ms
+PASS  07 throttle  |  gaps between finger runs 3008ms (limit 1 per 3s)
+PASS  09 fan-out  |  5 separate inspector runs; one retried alone
+PASS  11 batching  |  5 reports -> 1 bookkeeper run 01MAF9VFX7EQKNSCBSEZDS5TYM
+PASS  12 agent evals  |  experiment press-strategy drew scout-first; deferred scorer 01MAF9TZZBY1BFPKPGYS5MT0BR COMPLETED
+      trace: scout-the-door:COMPLETED -> confirm-it-is-a-door:COMPLETED -> scout-the-door:FAILED -> scout-the-door:COMPLETED -> a-crowd-forms:COMPLETED -> announce-the-queue:COMPLETED -> wait-at-the-rope:COMPLETED -> announce-the-pause:COMPLETED -> dramatic-pause:COMPLETED -> ask-for-a-signature:COMPLETED -> file-the-signature:COMPLETED -> press-strategy:COMPLETED -> scout-first-start-the-clock:COMPLETED -> scout-first-line-up:COMPLETED -> scout-first-rehearsal:COMPLETED -> scout-first-press-1:COMPLETED -> executor.nonstep:COMPLETED -> scout-first-stop-the-clock:COMPLETED -> dispatch-inspectors:COMPLETED
+FAIL  Error: timed out waiting for denied; saw [[8,"done","accepted"],[2,"done",null],[1,"retrying",null],[1,"done","scouted"],[10,"working","crowd"],[6,"done","admitted"],[6,"done","admitted"],[6,"done","admitted"],[6,"done","admitted"],[10,"done","admitted"],[5,"working","pause"],[6,"done","admitted"],[5,"done",null],[4,"working","approval"],[4,"done","approved"],[12,"working","strategy"],[3,"working","press"],[7,"working",null],[3,"retrying",null],[3,"working","press"],[3,"done",null],[7,"done","opened"],[9,"done","inspected"],[9,"done","inspected"],[9,"done","inspected"],[9,"retrying",null],[9,"done","inspected"],[9,"done","inspected"],[11,"done","ledger"]]
+FAILED (13 of 13 checks ran)

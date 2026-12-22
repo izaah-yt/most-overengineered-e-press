@@ -1,0 +1,16 @@
+# proof run 2026-12-22T16:37:04.225Z  app http://localhost:3000  dev server http://localhost:8288
+PASS  02 fail fast  |  painting: run 01MAF9T8JNKZWZV8GJ7WD5HJET FAILED after 1 attempt of 5 allowed
+PASS  05 sleep and cancel  |  run 01MAF9T8JPHKBADZD19E49QPAK CANCELLED while asleep; never reached the signature
+PASS  04b denial  |  denied: E was never pressed
+PASS  08 debounce  |  7 E events -> 1 run 01MAF9T8CPZDAK5YXXJ82ETAWV
+PASS  01 durable steps  |  scout-the-door failed once, then completed; the step before it ran once and was not repeated
+PASS  03 invoke  |  run 01MAF9T8JNGCHPH44YRT34PP3N invoked finger 2x: scout-first-rehearsal, scout-first-press-1
+PASS  04 wait for event  |  asked at 16:37:14, no finger run until it was signed
+PASS  10 priority  |  joined last of four; admitted order: You > Guest 1337 > Noob #4 > Builderman's cousin
+PASS  06 concurrency key  |  gaps in this place 1343, 1359, 1340ms (one at a time); next door overlapped to within 0ms
+PASS  07 throttle  |  gaps between finger runs 2995ms (limit 1 per 3s)
+PASS  09 fan-out  |  5 separate inspector runs; one retried alone
+PASS  11 batching  |  5 reports -> 1 bookkeeper run 01MAF9V7C1MYFW75G81562V9W1
+PASS  12 agent evals  |  experiment press-strategy drew scout-first; deferred scorer 01MAF9TQG4B81DZCFJYF6VVB79 COMPLETED
+      trace: scout-the-door:COMPLETED -> confirm-it-is-a-door:COMPLETED -> scout-the-door:FAILED -> scout-the-door:COMPLETED -> a-crowd-forms:COMPLETED -> announce-the-queue:COMPLETED -> wait-at-the-rope:COMPLETED -> announce-the-pause:COMPLETED -> dramatic-pause:COMPLETED -> ask-for-a-signature:COMPLETED -> wait-for-signature:COMPLETED -> file-the-signature:COMPLETED -> press-strategy:COMPLETED -> scout-first-start-the-clock:COMPLETED -> scout-first-line-up:COMPLETED -> scout-first-rehearsal:COMPLETED -> scout-first-press-1:COMPLETED -> executor.nonstep:COMPLETED -> scout-first-stop-the-clock:COMPLETED -> dispatch-inspectors:COMPLETED
+ALL PASS (13 of 13 checks ran)

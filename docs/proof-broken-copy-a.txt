@@ -1,0 +1,16 @@
+# proof run 2026-12-22T16:35:01.089Z  app http://localhost:3100  dev server http://localhost:8388
+FAIL  08 debounce  |  7 E events -> 7 run 01MAF9PCZTYGATB1T1PM8KF5G5
+FAIL  01 durable steps  |  scout-the-door failed once, then completed; the step before it ran once and was not repeated
+FAIL  03 invoke  |  run 01MAF9PD7MMH656B10Z54SFDMB invoked finger 0x: 
+PASS  04 wait for event  |  asked at 16:35:20, no finger run until it was signed
+PASS  10 priority  |  joined last of four; admitted order: Builderman's cousin > Guest 1337 > Guest 1337 > Builderman's cousin > You > Noob #4 > Guest 1337
+PASS  06 concurrency key  |  gaps in this place 1356, 1341, 1343, 2705, 1357, 1345ms (one at a time); next door ran alongside
+FAIL  07 throttle  |  gaps between finger runs 454ms (limit 1 per 3s)
+FAIL  09 fan-out  |  1 separate inspector runs; one retried alone
+FAIL  11 batching  |  1 reports -> 1 bookkeeper run 01MAF9Q306F84GNXZK9VGVPHX3
+FAIL  12 agent evals  |  experiment press-strategy drew direct; deferred scorer 01MAF9Q2GJC8ST6ED3QF4J86FX FAILED
+      trace: confirm-it-is-a-door:COMPLETED -> scout-the-door:COMPLETED -> a-crowd-forms:COMPLETED -> announce-the-queue:COMPLETED -> wait-at-the-rope:RUNNING
+FAIL  Error: timed out waiting for rejection; saw [[8,"done","accepted"]]
+FAIL  Error: timed out waiting for sweep-up; saw [[8,"done","accepted"],[2,"done",null],[1,"done","scouted"],[10,"working","crowd"],[10,"done","admitted"],[5,"working","pause"],[6,"done","admitted"],[6,"done","admitted"],[5,"done",null],[4,"working","approval"],[6,"done","admitted"],[6,"done","admitted"]]
+FAIL  Error: timed out waiting for denied; saw [[8,"done","accepted"],[2,"done",null],[1,"done","scouted"],[10,"working","crowd"],[10,"done","admitted"],[5,"working","pause"],[5,"done",null],[4,"working","approval"],[4,"done","approved"],[12,"working","strategy"],[3,"working","press"],[7,"working",null],[3,"working","press"],[3,"done",null],[7,"done","opened"],[9,"done","inspected"],[11,"done","ledger"],[9,"done","inspected"],[11,"done","ledger"],[9,"done","inspected"],[11,"done","ledger"],[9,"done","inspected"],[11,"done","ledger"],[9,"done","inspected"],[11,"done","ledger"],[6,"done","admitted"],[6,"done","admitted"],[6,"done","admitted"],[6,"done","admitted"],[6,"done","admitted"]]
+10 FAILED

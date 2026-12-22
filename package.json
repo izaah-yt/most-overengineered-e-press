@@ -1,0 +1,33 @@
+{
+  "name": "most-overengineered-e-press",
+  "version": "1.0.0",
+  "description": "Pressing E to open a door, through all twelve Inngest primitives.",
+  "scripts": {
+    "build": "esbuild web/app.ts --bundle --minify --format=esm --target=es2022 --outfile=public/app.js",
+    "start": "node src/server.ts",
+    "dev": "npm run build && node --env-file-if-exists=.env src/server.ts",
+    "inngest": "inngest-cli dev -u http://localhost:3000/api/inngest --no-discovery",
+    "typecheck": "tsc",
+    "prove": "tsx scripts/prove.ts"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "inngest": "^4.28.1",
+    "three": "^0.188.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "esbuild": "^0.28.2",
+    "inngest-cli": "^1.59.0",
+    "playwright-core": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  }
+}
